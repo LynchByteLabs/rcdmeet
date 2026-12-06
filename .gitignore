@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+*.egg-info/
+*.egg
+
+# Entornos virtuales
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Grabaciones (no subir audio de pruebas)
+grabaciones/
+*.wav
+
+# Variables de entorno
+.env
+.env.local
+
+# Logs
+*.log
+
+# Archivos internos del proceso de desarrollo (no son parte del producto)
+.superpowers/
+docs/superpowers/
+PLAN.md
+
+# Transcripciones generadas por el usuario (no subir contenido de audio/texto)
+*.txt

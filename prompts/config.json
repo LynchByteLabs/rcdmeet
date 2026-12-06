@@ -1,0 +1,6 @@
+{
+  "url_ollama": "http://localhost:11434/api/generate",
+  "modelo": "qwen3.5:4b",
+  "num_ctx": 64768,
+  "num_gpu": 25
+}

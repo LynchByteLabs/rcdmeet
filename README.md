@@ -124,8 +124,6 @@ La aplicación detecta automáticamente las características de tu equipo (SO, C
 
 Si seleccionas un modelo demasiado pesado para tu equipo, la aplicación mostrará una advertencia en rojo. Puedes usarlo igual, pero el equipo podría volverse lento durante la transcripción.
 
-**WhisperX:** requiere GPU NVIDIA con CUDA y 8 GB+ de RAM. Si tu equipo no cumple, no estará disponible. WhisperX permite saber quién habla cada segmento (diarización), pero es opcional y no está incluido en esta versión.
-
 ## Transcripción de videos
 
 La aplicación puede extraer el audio de archivos de video (.mp4, .avi, .mov, .mkv, etc.) y transcribirlo:
@@ -144,4 +142,4 @@ MIT. Puedes usarlo, modificarlo y regalarlo libremente.
 
 ## Autor
 
-rbejerano
+Lynch Byte

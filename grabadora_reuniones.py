@@ -36,7 +36,7 @@ import wave
 
 from audio_backend import create_capture
 from whisper_transcriber import WhisperTranscriber, list_available_models
-from system_requirements import SystemInfo, modelo_whisper_recomendado, puede_ejecutar_whisperx, espacio_suficiente_para_modelo
+from system_requirements import SystemInfo, modelo_whisper_recomendado, espacio_suficiente_para_modelo
 from video_audio import ffmpeg_disponible, extraer_audio, formatos_video_soportados
 from minuta_generator import (
     generar_minuta as _mg_generar_minuta,
@@ -1415,7 +1415,6 @@ class MeetingRecorderApp(ctk.CTk):
         info = self.system_info
         recomendado, razon, desaconsejados = modelo_whisper_recomendado(info)
         suficiente, necesario = espacio_suficiente_para_modelo(recomendado, info)
-        whisperx = "Sí" if puede_ejecutar_whisperx(info) else "No"
 
         mensaje = (
             f"Tu equipo:\n"
@@ -1427,8 +1426,7 @@ class MeetingRecorderApp(ctk.CTk):
             f"  Espacio libre: {info.espacio_libre_gb} GB\n\n"
             f"Modelo recomendado: {recomendado}\n"
             f"Razón: {razon}\n"
-            f"Espacio necesario para {recomendado}: {necesario} GB\n"
-            f"WhisperX disponible: {whisperx}\n\n"
+            f"Espacio necesario para {recomendado}: {necesario} GB\n\n"
             "Puedes elegir cualquier modelo, pero los más pesados pueden"
             " ralentizar tu equipo."
         )
@@ -1574,14 +1572,12 @@ class MeetingRecorderApp(ctk.CTk):
 
     def _acerca_de(self):
         info = self.system_info
-        whisperx_disponible = "Sí" if puede_ejecutar_whisperx(info) else "No (necesita GPU + CUDA + 8 GB+ RAM)"
         mensaje = (
             "Grabadora de Reuniones - Voz\n"
             "Versión 1.0\n\n"
             "Programa de escritorio en Python para grabar reuniones de Teams, Zoom, etc.\n"
             "Solo audio, sin video.\n\n"
-            "Whisper es local: el modelo se descarga una vez y todo el procesamiento ocurre en tu equipo.\n"
-            f"WhisperX disponible: {whisperx_disponible}\n\n"
+            "Whisper es local: el modelo se descarga una vez y todo el procesamiento ocurre en tu equipo.\n\n"
             "Desarrollado por: Lynch Byte\n\n"
             "Licencia MIT. Código abierto."
         )

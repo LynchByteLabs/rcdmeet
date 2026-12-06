@@ -128,11 +128,6 @@ def modelo_whisper_recomendado(info: SystemInfo):
     ]
 
 
-def puede_ejecutar_whisperx(info: SystemInfo):
-    """WhisperX necesita casi obligatoriamente GPU y buena RAM."""
-    return info.tiene_cuda and info.memoria_total_gb >= 8
-
-
 def espacio_suficiente_para_modelo(modelo: str, info: SystemInfo):
     """Verifica si hay espacio libre en disco para descargar el modelo."""
     tamanos_estimados_gb = {
